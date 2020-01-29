@@ -5,3 +5,4 @@
 * [Indie Hackers: Work Together to Build Profitable Online Businesses](https://www.indiehackers.com/)
 * https://github.com/nhn/tui.editor
 * https://kentcdodds.com/blog/authentication-in-react-applications
+* https://marmelab.com/react-admin/Authentication.html
