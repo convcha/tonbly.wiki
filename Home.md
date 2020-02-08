@@ -9,3 +9,4 @@
 * https://github.com/nhn/tui.image-editor/issues/100
 * [sysgears/apollo-universal-starter-kit](https://github.com/sysgears/apollo-universal-starter-kit)
 * [Authentication For Your React and Express Application w/ JSON Web Tokens](https://medium.com/@faizanv/authentication-for-your-react-and-express-application-w-json-web-tokens-923515826e0#3432)
+* [oldboyxx/jira_clone: A simplified Jira clone built with React/Babel (Client), and Node/TypeScript (API). Auto formatted with Prettier, tested with Cypress.](https://github.com/oldboyxx/jira_clone)
