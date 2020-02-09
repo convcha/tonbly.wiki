@@ -1,5 +1,12 @@
 # References
 
+## Feature
+
+* mention
+  * [Allow extension to implement mention providers · Issue #170 · nhn/tui.editor](https://github.com/nhn/tui.editor/issues/170)
+
+## Other
+
 * [Exploring Hasura as a Headless CMS](https://blog.hasura.io/exploring-hasura-as-a-headless-cms/)
 * [１人でweb, iOS, Androidアプリを作ったので、ついでに世界を目指そうと思う｜__shinji__｜note](https://note.com/__shinji__/n/nce6f04fed9d2)
 * [Indie Hackers: Work Together to Build Profitable Online Businesses](https://www.indiehackers.com/)
