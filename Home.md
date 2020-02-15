@@ -4,6 +4,8 @@
 
 * mention
   * [Allow extension to implement mention providers · Issue #170 · nhn/tui.editor](https://github.com/nhn/tui.editor/issues/170)
+  * [Gsoc 2019 — Implementing user mentions feature for Apache Allura](https://medium.com/@shalithasuranga/gsoc-2019-implementing-user-mentions-feature-for-apache-allura-4e5e4df8b2db)
+  * [Has anyone implemented an autosuggest / mentions feature that converts them to markdown links? · Issue #569 · sparksuite/simplemde-markdown-editor](https://github.com/sparksuite/simplemde-markdown-editor/issues/569)
 
 ## Other
 
