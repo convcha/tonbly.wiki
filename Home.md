@@ -13,3 +13,4 @@
 * [oldboyxx/jira_clone: A simplified Jira clone built with React/Babel (Client), and Node/TypeScript (API). Auto formatted with Prettier, tested with Cypress.](https://github.com/oldboyxx/jira_clone)
 * [【2020年版】社内Wikiツールまとめ14選 | 社内の情報共有に効果を発揮するサービスを紹介](https://utilly.jp/2020/01/03/wikiservice/)
 * [HasuraさんはTwitterを使っています 「Benefits of Fluent APIs for #GraphQL 🤖 Write queries as objects instead of strings ⛓️ More readable code via chaining 🔥 Avoid redundancy of type definitions 💂 Strong typing 🏃 Autocompletion Here's a thread of #fluentAPI clients we've explored👇」 / Twitter](https://mobile.twitter.com/hasurahq/status/1222197037459890176)
+* [GCP連載#3 Goでサーバーレスな管理画面アプリを作る | Future Tech Blog - フューチャーアーキテクト](https://future-architect.github.io/articles/20200207/)
