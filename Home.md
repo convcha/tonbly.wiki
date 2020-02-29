@@ -14,3 +14,5 @@
 * [【2020年版】社内Wikiツールまとめ14選 | 社内の情報共有に効果を発揮するサービスを紹介](https://utilly.jp/2020/01/03/wikiservice/)
 * [HasuraさんはTwitterを使っています 「Benefits of Fluent APIs for #GraphQL 🤖 Write queries as objects instead of strings ⛓️ More readable code via chaining 🔥 Avoid redundancy of type definitions 💂 Strong typing 🏃 Autocompletion Here's a thread of #fluentAPI clients we've explored👇」 / Twitter](https://mobile.twitter.com/hasurahq/status/1222197037459890176)
 * [GCP連載#3 Goでサーバーレスな管理画面アプリを作る | Future Tech Blog - フューチャーアーキテクト](https://future-architect.github.io/articles/20200207/)
+* [vendure-ecommerce/vendure: A headless GraphQL ecommerce framework for the modern web](https://github.com/vendure-ecommerce/vendure)
+* [developit/snarkdown: A snarky 1kb Markdown parser written in JavaScript](https://github.com/developit/snarkdown)
