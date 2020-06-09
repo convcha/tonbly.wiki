@@ -18,3 +18,4 @@
 * [developit/snarkdown: A snarky 1kb Markdown parser written in JavaScript](https://github.com/developit/snarkdown)
 * [HasuraさんはTwitterを使っています 「Benefits of Fluent APIs for #GraphQL 🤖 Write queries as objects instead of strings ⛓️ More readable code via chaining 🔥 Avoid redundancy of type definitions 💂 Strong typing 🏃 Autocompletion Here's a thread of #fluentAPI clients we've explored👇」 / Twitter](https://mobile.twitter.com/hasurahq/status/1222197037459890176)
 * [HasuraさんはTwitterを使っています 「🤔 How do you currently solve #authentication? Here’s a summary of #AuthN solutions from this #HackerNews thread: https://t.co/Zc56idDwqD 👇👇👇」 / Twitter](https://mobile.twitter.com/HasuraHQ/status/1233113948737560577)
+* [remirror/remirror： A universal react text editor built with prosemirror](https://github.com/remirror/remirror)
