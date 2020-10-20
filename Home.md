@@ -21,3 +21,4 @@
 * [remirror/remirror： A universal react text editor built with prosemirror](https://github.com/remirror/remirror)
 * https://qiita.com/kanye__east/items/6ce521d08ca3a870b73e
 * [godaddy/react-markdown-github： React component that renders Markdown similarly to Github's formatting](https://github.com/godaddy/react-markdown-github)
+* [bytedance/bytemd： A hackable Markdown editor component built with Svelte](https://github.com/bytedance/bytemd)
